@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SHASTHA Premium Visiting Card</title>
+    <style>
+      :root {
+        --bg1: #0f172a;
+        --bg2: #1e3a8a;
+        --gold1: #f59e0b;
+        --gold2: #f97316;
+        --text: #f8fafc;
+      }
+
+      body {
+        margin: 0;
+        padding: 24px;
+        background: #e2e8f0;
+        font-family: "Segoe UI", Arial, sans-serif;
+      }
+
+      .sheet {
+        max-width: 900px;
+        margin: 0 auto;
+        display: grid;
+        gap: 20px;
+      }
+
+      .card {
+        width: 3.5in;
+        height: 2in;
+        border-radius: 18px;
+        padding: 18px;
+        box-sizing: border-box;
+        position: relative;
+        overflow: hidden;
+        box-shadow: 0 16px 28px rgba(0, 0, 0, 0.25);
+      }
+
+      .front {
+        background: linear-gradient(135deg, var(--bg1), var(--bg2));
+        color: var(--text);
+      }
+
+      .front::after {
+        content: "";
+        position: absolute;
+        width: 150px;
+        height: 150px;
+        right: -40px;
+        top: -40px;
+        border-radius: 50%;
+        background: linear-gradient(135deg, rgba(249, 115, 22, 0.35), rgba(245, 158, 11, 0.08));
+      }
+
+      .brand {
+        font-size: 20px;
+        font-weight: 800;
+        letter-spacing: 0.3px;
+      }
+
+      .sub {
+        margin-top: 4px;
+        font-size: 11px;
+        color: #cbd5e1;
+        font-weight: 600;
+      }
+
+      .tagline {
+        margin-top: 28px;
+        font-size: 14px;
+        max-width: 250px;
+      }
+
+      .chip {
+        margin-top: 12px;
+        display: inline-block;
+        font-size: 10px;
+        color: #fed7aa;
+        border: 1px solid rgba(251, 146, 60, 0.5);
+        background: rgba(251, 146, 60, 0.18);
+        border-radius: 999px;
+        padding: 4px 8px;
+      }
+
+      .back {
+        background: #ffffff;
+        border: 2px solid #0f172a;
+      }
+
+      .back h2 {
+        margin: 0;
+        color: #0f172a;
+        font-size: 17px;
+        font-weight: 700;
+      }
+
+      .line {
+        margin-top: 6px;
+        color: #334155;
+        font-size: 12.5px;
+      }
+
+      .phones {
+        margin-top: 10px;
+        font-size: 15px;
+        color: #b45309;
+        font-weight: 800;
+      }
+
+      .fleet {
+        margin-top: 9px;
+        font-size: 11px;
+        color: #0f172a;
+        font-weight: 700;
+      }
+
+      .domain {
+        margin-top: 10px;
+        font-size: 11px;
+        color: #1d4ed8;
+        font-weight: 700;
+      }
+
+      @media print {
+        body {
+          background: #fff;
+          padding: 0;
+        }
+        .sheet {
+          gap: 8px;
+          margin: 0;
+        }
+        .card {
+          box-shadow: none;
+          border-radius: 0;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="sheet">
+      <div class="card front">
+        <div class="brand">SHASTHA TOURS & TRAVELS</div>
+        <div class="sub">KARIKE | ELLUKOCHI | PANATHUR</div>
+        <div class="tagline">Premium taxi and tour travel for local and outstation trips.</div>
+        <div class="chip">TEMPO TRAVELLER | XYLO</div>
+      </div>
+
+      <div class="card back">
+        <h2>Book Your Ride</h2>
+        <div class="line">Temple Tour | Wedding Travel | Group Tours | Any-State Travel</div>
+        <div class="phones">9483752953 | 9482752953</div>
+        <div class="fleet">Safe Driving • Clean Vehicles • Reliable Service</div>
+        <div class="domain">shastha.xyz</div>
+      </div>
+    </div>
+  </body>
+</html>
