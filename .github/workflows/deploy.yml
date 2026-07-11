@@ -20,7 +20,7 @@ jobs:
         run: ssh-keyscan -p ${{ secrets.SSH_PORT }} -H ${{ secrets.SSH_HOST }} >> ~/.ssh/known_hosts
 
       - name: Deploy with rsync
-        run: rsync --exclude '.git*' -avz -e "ssh -p ${{ secrets.SSH_PORT }}" . ${{ secrets.USER_NAME }}@${{ secrets.SSH_HOST }}:/var/www/html/
+        run: rsync --exclude '.git*' -avz -e "ssh -p ${{ secrets.SSH_PORT }}" . ${{ secrets.USER_NAME }}@${{ secrets.SSH_HOST }}:/var/www/shastha.xyz/
 
 #      - name: Restart Server
 #        uses: appleboy/ssh-action@master
